@@ -1,0 +1,3 @@
+{
+  "install": "python3 -c \"import sys; assert sys.version_info >= (3, 8), 'Python 3.8+ required'\" && mkdir -p \"$HOME/.agents/skills\" \"$HOME/.claude/skills\" && for d in \"$PWD\"/skills/founder-*; do [ -d \"$d\" ] || continue; name=\"$(basename \"$d\")\"; rm -rf \"$HOME/.agents/skills/$name\" \"$HOME/.claude/skills/$name\"; cp -R \"$d\" \"$HOME/.agents/skills/$name\"; cp -R \"$d\" \"$HOME/.claude/skills/$name\"; done"
+}
